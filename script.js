@@ -1,3 +1,4 @@
+
 const URL_MODELO = "./my-pose-model/";
 
 const UMBRAL = 0.8;
